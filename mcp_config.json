@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "laravel-mcp-test": {
+      "command": "/Users/zemichael/Addweb/MCP/laravel-mcp-test-v1/mcp-server.sh",
+      "args": [],
+      "cwd": "/Users/zemichael/Addweb/MCP/laravel-mcp-test-v1"
+    }
+  },
+  "models": [
+    {
+      "title": "laravel-mcp-test",
+      "provider": "ollama",
+      "model": "llama3.2"
+    },
+    {
+      "title": "llama3.2",
+      "provider": "ollama",
+      "model": "llama3.2"
+    }
+  ]
+}
